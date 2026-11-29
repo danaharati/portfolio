@@ -5,7 +5,7 @@
 .hero--about .float--pen { left: calc(var(--u) * (259 - 35.01)); top: calc(var(--u) * (330.5 - 174.84)); }
 .hero--about .float--cursor { left: calc(var(--u) * 1640); top: calc(var(--u) * 515); }
 
-.about { position: relative; height: calc(var(--u) * 1085); overflow-x: clip; }
+.about { position: relative; height: calc(var(--u) * 900); overflow-x: clip; }
 
 .about__photo {
   position: absolute; z-index: 1;
@@ -53,18 +53,8 @@
 .what h3 { font-size: calc(var(--u) * 30); font-weight: 700; line-height: calc(var(--u) * 38); margin-bottom: calc(var(--u) * 14); }
 .what p { font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 32); }
 
-.marquee { position: absolute; left: 0; right: 0; top: calc(var(--u) * 936); overflow: hidden; }
-.marquee__track { display: flex; width: max-content; animation: marquee 40s linear infinite; }
-.marquee__track span {
-  flex: none; padding-right: calc(var(--u) * 80);
-  font-family: var(--font-display); font-size: calc(var(--u) * 50); line-height: calc(var(--u) * 50);
-  color: var(--purple); white-space: nowrap;
-}
-@keyframes marquee { to { transform: translateX(-50%); } }
-.about__copy { position: absolute; left: 0; right: 0; top: calc(var(--u) * 1022); text-align: center; font-size: calc(var(--u) * 16); line-height: calc(var(--u) * 24); opacity: .6; }
 
-@media (prefers-reduced-motion: reduce) { .marquee__track { animation: none; } }
-
+@media (prefers-reduced-motion: reduce) { 
 /* ---------- מובייל (אין פריים מובייל בפיגמה — לפי שפת העיצוב של mobile_home, 390px) ---------- */
 @media (max-width: 800px) {
   .hero--about .hero__design { width: calc(var(--u) * 368); }
@@ -74,7 +64,7 @@
   .hero--about .float--pen { left: calc(var(--u) * 61.44); top: calc(var(--u) * 118.43); }
   .hero--about .float--cursor { left: calc(var(--u) * 293); top: calc(var(--u) * 309); }
   .about { height: auto; padding: calc(var(--u) * 24) calc(var(--u) * 24) calc(var(--u) * 24); display: flex; flex-direction: column; }
-  .about__photo, .about__intro, .about__what, .marquee, .about__copy { position: static; }
+  .about__photo, .about__intro, .about__what { position: static; }
   .about__photo { width: 100%; height: auto; aspect-ratio: 616 / 597; border-radius: calc(var(--u) * 16); }
   .about__intro { width: auto; margin-top: calc(var(--u) * 32); gap: calc(var(--u) * 16); }
   .about__intro h2 { font-size: calc(var(--u) * 30); line-height: calc(var(--u) * 38); }
@@ -89,7 +79,4 @@
   .what::before { width: calc(var(--u) * 48); height: calc(var(--u) * 5); margin-bottom: calc(var(--u) * 12); }
   .what h3 { font-size: calc(var(--u) * 22); line-height: calc(var(--u) * 28); margin-bottom: calc(var(--u) * 8); }
   .what p { font-size: calc(var(--u) * 16); line-height: calc(var(--u) * 26); }
-  .marquee { margin: calc(var(--u) * 56) calc(var(--u) * -24) 0; }
-  .marquee__track span { font-size: calc(var(--u) * 28); line-height: calc(var(--u) * 32); padding-right: calc(var(--u) * 44); }
-  .about__copy { margin-top: calc(var(--u) * 24); font-size: calc(var(--u) * 12); line-height: calc(var(--u) * 18); }
-}
+  

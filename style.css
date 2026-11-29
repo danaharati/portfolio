@@ -201,6 +201,7 @@ html { scroll-behavior: smooth; }
 /* clicking the arrow stops with the arrow ~10px from the top of the screen */
 #projects { scroll-margin-top: calc(var(--u) * (953 - 826) + 10px); }
 @media (prefers-reduced-motion: reduce) {
+  .marquee__track { animation: none; }
   .float--pen, .float--cursor, .scroll-down, .scroll-down img, .hero__design, .hero__beyond .w, .logo, .tagline, .nav, .about-btn, .theme-toggle { animation: none; }
   html.js .card { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
@@ -308,29 +309,25 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
 .footer {
   position: relative;
   direction: ltr;
-  height: calc(var(--u) * 494);
+  height: calc(var(--u) * 330);
+  overflow: hidden;
   text-align: center;
   white-space: nowrap;
 }
-.footer__big {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: calc(var(--u) * 60);
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: calc(var(--u) * 230);
-  line-height: 1;
-  color: transparent;
-  background: linear-gradient(to top, var(--theme-bg) 14.61%, var(--purple) 86.9%);
-  -webkit-background-clip: text;
-  background-clip: text;
+/* "LET'S TALK" strip that keeps moving (same as About) */
+.marquee { position: absolute; left: 0; right: 0; top: calc(var(--u) * 50); overflow: hidden; }
+.marquee__track { display: flex; width: max-content; animation: marquee 40s linear infinite; }
+.marquee__track span {
+  flex: none; padding-right: calc(var(--u) * 80);
+  font-family: var(--font-display); font-size: calc(var(--u) * 50); line-height: calc(var(--u) * 50);
+  color: var(--purple); white-space: nowrap;
 }
+@keyframes marquee { to { transform: translateX(-50%); } }
 .footer__links {
   position: absolute;
   left: 0;
   right: 0;
-  top: calc(var(--u) * 300);
+  top: calc(var(--u) * 150);
   font-size: calc(var(--u) * 34);
   line-height: calc(var(--u) * 44);
 }
@@ -338,7 +335,7 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
   position: absolute;
   left: 0;
   right: 0;
-  top: calc(var(--u) * 400);
+  top: calc(var(--u) * 250);
   font-size: calc(var(--u) * 16);
   line-height: calc(var(--u) * 24);
   opacity: .6;
@@ -371,10 +368,11 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
   .card { height: calc(var(--u) * 304); border-radius: calc(var(--u) * 16); }
   .card__label { right: calc(var(--u) * 20); bottom: calc(var(--u) * 16); gap: calc(var(--u) * 9); font-size: calc(var(--u) * 18); line-height: calc(var(--u) * 24); }
   .card__label img { width: calc(var(--u) * 32); height: calc(var(--u) * 14.5); }
-  .footer { height: calc(var(--u) * 204); }
-  .footer__big { top: calc(var(--u) * 31); font-size: calc(var(--u) * 51); }
-  .footer__links { top: calc(var(--u) * 90); font-size: calc(var(--u) * 16); line-height: calc(var(--u) * 24); }
-  .footer__copy { top: calc(var(--u) * 146); font-size: calc(var(--u) * 12); line-height: calc(var(--u) * 18); }
+  .footer { height: calc(var(--u) * 190); }
+  .marquee { top: calc(var(--u) * 30); }
+  .marquee__track span { font-size: calc(var(--u) * 28); line-height: calc(var(--u) * 32); padding-right: calc(var(--u) * 44); }
+  .footer__links { top: calc(var(--u) * 84); font-size: calc(var(--u) * 16); line-height: calc(var(--u) * 24); }
+  .footer__copy { top: calc(var(--u) * 140); font-size: calc(var(--u) * 12); line-height: calc(var(--u) * 18); }
 }
 
 @media (prefers-reduced-motion: reduce) {
