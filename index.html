@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans&family=Special+Gothic+Expanded+One&family=Heebo:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261129a">
+  <link rel="stylesheet" href="style.css?v=20261201c">
   <link rel="stylesheet" href="menu.css?v=20261120a">
   <script>
     /* apply the saved theme before first paint */
@@ -82,22 +82,29 @@
   </header>
 
   <main id="projects" class="projects">
-    <a class="card card--white" href="#michsaf">
-      <img class="card__logo" src="assets/michsaf-logo.svg" alt="Michsaf" width="723" height="643">
+    <a class="card card--white card--michsaf card--hover-video" href="#michsaf">
+      <video class="card__media" src="assets/michsaf-cover.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
+      <img class="card__logo card__poster" src="assets/michsaf-logo.svg" alt="Michsaf" width="723" height="643">
       <span class="card__label"><img src="assets/arrow-left.svg" alt="" width="33" height="15"><span>Michsaf</span></span>
     </a>
-    <a class="card card--hover-video" href="plantie.html">
+    <a class="card card--hover-video" href="footvolley.html">
+      <video class="card__media" src="assets/footvolley-cover.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
+      <img class="card__media card__poster" src="assets/footvolley/logo.jpg" alt="">
+      <span class="card__label"><img src="assets/arrow-left.svg" alt="" width="33" height="15"><span>Footvolley Club</span></span>
+    </a>
+    <a class="card card--white card--movo card--hover-video" href="#movo">
+      <video class="card__media" src="assets/movo-cover.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
+      <img class="card__media card__poster" src="assets/movo-cover.jpg" alt="Movo">
+      <span class="card__label"><img src="assets/arrow-left.svg" alt="" width="33" height="15"><span>Movo</span></span>
+    </a>
+    <a class="card card--hover-video card--plantie" href="plantie.html">
       <video class="card__media" src="assets/plantie-cover.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
       <img class="card__media card__poster" src="assets/plantie-cover.jpg" alt="">
       <span class="card__label"><img src="assets/arrow-left.svg" alt="" width="33" height="15"><span>Plantie</span></span>
     </a>
-    <a class="card" href="ytong.html">
+    <a class="card card--ytong" href="ytong.html">
       <img class="card__media" src="assets/ytong-cover.jpg" alt="" loading="lazy">
       <span class="card__label"><img src="assets/arrow-left.svg" alt="" width="33" height="15"><span>Ytong Catalog</span></span>
-    </a>
-    <a class="card" href="footvolley.html">
-      <img class="card__media" src="assets/footvolley/logo.jpg" alt="" loading="lazy">
-      <span class="card__label"><img src="assets/arrow-left.svg" alt="" width="33" height="15"><span>Footvolley Club</span></span>
     </a>
     <!-- Hidden until they have a cover and a page (restore by moving back out of the comment):
     <a class="card" href="#supermarket-cart">

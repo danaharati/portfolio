@@ -78,7 +78,7 @@ img { display: block; }
   position: absolute;
   z-index: 0;
   left: 50%;
-  top: calc(var(--u) * 210);
+  top: calc(var(--u) * 128);
   width: calc(var(--u) * 1791);
   transform: translateX(-50%);
   font-size: calc(var(--u) * 390);
@@ -96,7 +96,7 @@ img { display: block; }
   z-index: 1;
   left: 0;
   right: 0;
-  top: calc(var(--u) * 515);
+  top: calc(var(--u) * 433);
   font-size: calc(var(--u) * 110);
   line-height: 1;
   white-space: nowrap;
@@ -106,7 +106,7 @@ img { display: block; }
   position: absolute;
   left: 0;
   right: 0;
-  top: calc(var(--u) * 681);
+  top: calc(var(--u) * 599);
   font-size: calc(var(--u) * 40);
   white-space: nowrap;
 }
@@ -364,7 +364,7 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
   #projects { scroll-margin-top: calc(var(--u) * (495 - 423) + 10px); }
   .float--pen { left: calc(var(--u) * 61.44); top: calc(var(--u) * 118.43); width: calc(var(--u) * 20.04); height: calc(var(--u) * 100.07); }
   .float--cursor { left: calc(var(--u) * 302); top: calc(var(--u) * 283); width: calc(var(--u) * 66); height: calc(var(--u) * 72); }
-  .projects { grid-template-columns: calc(var(--u) * 342); row-gap: calc(var(--u) * 20); padding-bottom: calc(var(--u) * 41); }
+  .projects { grid-template-columns: calc(var(--u) * 342); row-gap: calc(var(--u) * 20); padding-bottom: calc(var(--u) * 42); }
   .card { height: calc(var(--u) * 304); border-radius: calc(var(--u) * 16); }
   .card__label { right: calc(var(--u) * 20); bottom: calc(var(--u) * 16); gap: calc(var(--u) * 9); font-size: calc(var(--u) * 18); line-height: calc(var(--u) * 24); }
   .card__label img { width: calc(var(--u) * 32); height: calc(var(--u) * 14.5); }
@@ -381,3 +381,14 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
 }
 
 .footer__links a:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+
+/* project order: desktop reads Michsaf, Footvolley / Movo, Plantie / Ytong; phones read Michsaf, Footvolley, Plantie, Movo, Ytong (Figma home) */
+@media (max-width: 800px) {
+  .card--plantie { order: 1; }
+  .card--movo { order: 2; }
+  .card--ytong { order: 3; }
+}
+
+/* Movo card: white card, the logo animation sits whole inside it */
+.card--movo .card__media { object-fit: contain; }
+.card--michsaf .card__media { object-fit: contain; }

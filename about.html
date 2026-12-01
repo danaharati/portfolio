@@ -30,9 +30,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans&family=Special+Gothic+Expanded+One&family=Heebo:wght@400&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261129a">
+  <link rel="stylesheet" href="style.css?v=20261201b">
   <link rel="stylesheet" href="menu.css?v=20261120a">
-  <link rel="stylesheet" href="about.css?v=20261129a">
+  <link rel="stylesheet" href="about.css?v=20261201b">
   <script>
     /* apply the saved theme before first paint */
     document.documentElement.classList.add("js");
@@ -68,11 +68,7 @@
     <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 1.5h22M1 8h22M1 14.5h22"/></svg></button>
     <a href="index.html" class="logo" aria-label="Dana Harati — home"><img class="themed" src="assets/logo.svg" alt="Dana Harati" width="413" height="119"></a>
 
-    <img class="float float--pen" src="assets/pen.png" alt="" width="318" height="1588">
-
-    <h1><span class="hero__design">ABOUT</span> <span class="hero__beyond"><span class="w">I'M DANA.</span></span></h1>
-
-    <img class="float float--cursor" src="assets/cursor.png" alt="" width="749" height="821">
+    <h1><span class="hero__design">HELLO</span> <span class="hero__beyond"><span class="w">I'M DANA.</span></span></h1>
 
     <p class="tagline">From brand identity to interface to motion, one consistent visual language</p>
 
@@ -82,7 +78,11 @@
   </header>
 
   <main class="about">
-    <img class="about__photo" src="assets/dana.jpg" alt="Dana Harati" width="616" height="597">
+    <div class="about__decor" aria-hidden="true">
+      <span class="orb orb--1"></span><span class="orb orb--2"></span><span class="orb orb--3"></span>
+      <img class="float float--cursor" src="assets/cursor.png" alt="" width="749" height="821">
+      <img class="float float--pen" src="assets/pen.png" alt="" width="318" height="1588">
+    </div>
 
     <section class="about__intro">
       <h2>Nice to Meet You!</h2>
@@ -104,14 +104,17 @@
       <h2>What I do</h2>
       <div class="about__cols">
         <div class="what">
+          <span class="what__no">01</span>
           <h3>Branding &amp; identity</h3>
           <p>Brand identities and a consistent visual language across digital, social, print and retail.</p>
         </div>
         <div class="what">
+          <span class="what__no">02</span>
           <h3>UX/UI</h3>
           <p>Websites, apps and landing pages, from wireframes to polished interfaces and thoughtful user experiences.</p>
         </div>
         <div class="what">
+          <span class="what__no">03</span>
           <h3>Motion</h3>
           <p>Animation and motion in After Effects that gives interfaces and brand content life.</p>
         </div>
