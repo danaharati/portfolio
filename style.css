@@ -392,3 +392,24 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
 /* Movo card: white card, the logo animation sits whole inside it */
 .card--movo .card__media { object-fit: contain; }
 .card--michsaf .card__media { object-fit: contain; }
+.card--footvolley .card__media { object-fit: contain; }
+
+/* back-to-top button (totop.js): bottom-right on every page */
+.to-top {
+  position: fixed; z-index: 60;
+  right: calc(var(--u) * 40); bottom: calc(var(--u) * 40);
+  display: flex; align-items: center; justify-content: center;
+  width: calc(var(--u) * 56); height: calc(var(--u) * 56);
+  border: 0; border-radius: 50%; padding: 0; cursor: pointer;
+  background: var(--theme-text); color: var(--theme-bg);
+  opacity: 0; visibility: hidden; transform: translateY(calc(var(--u) * 16));
+  transition: opacity .3s ease, transform .3s ease, visibility .3s, background-color .2s;
+}
+.to-top.is-on { opacity: 1; visibility: visible; transform: none; }
+.to-top:hover { transform: translateY(calc(var(--u) * -4)); }
+.to-top:focus-visible { outline: 2px solid var(--theme-text); outline-offset: 3px; }
+.to-top svg { width: 46%; height: 46%; display: block; }
+@media (max-width: 800px) {
+  .to-top { right: calc(var(--u) * 16); bottom: calc(var(--u) * 16); width: calc(var(--u) * 44); height: calc(var(--u) * 44); }
+}
+@media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }

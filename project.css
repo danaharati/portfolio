@@ -19,10 +19,8 @@ html { scroll-behavior: auto; }
 }
 .p-hero--photo .logo img { filter: invert(1); }
 
-/* Ytong: רקע צהוב + וידאו */
-.p-hero--ytong { background: #ffc42e; }
-.p-hero--ytong video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.p-hero--ytong .logo img { filter: none; }
+/* Ytong: photo hero (Figma: desktop_ytong / mobile_ytong) */
+.p-hero--ytong { background: url(assets/ytong/hero-d.jpg) center / cover no-repeat, #5b5b5b; }
 
 .p-title {
   position: absolute;
@@ -37,6 +35,7 @@ html { scroll-behavior: auto; }
   color: #000;
 }
 .p-title--plantie { top: calc(var(--u) * 665); color: #fff; }
+.p-title--ytong { color: #fff; }
 .p-title--ytong, .p-title--foot { top: calc(var(--u) * 620); }
 
 /* ---------- מידע ---------- */
@@ -147,7 +146,7 @@ html { scroll-behavior: auto; }
 /* מובייל: צבעי כפתור החזרה לפי ה-hero */
 @media (max-width: 800px) {
   .p-hero--photo .back { color: #fff; }
-  .p-hero--ytong .back { color: #000; }
+  .p-hero--ytong { background: url(assets/ytong/hero-m.jpg) center / cover no-repeat, #5b5b5b; }
 }
 
 /* Plantie, mobile: 31px rhythm between the sections (Figma mobile_plantie / EN) */

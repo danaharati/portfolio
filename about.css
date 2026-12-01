@@ -52,10 +52,10 @@
 
 /* What I do: title y1520, numbers y1602, headings y1654, text y1706 */
 .about__what { position: absolute; left: calc(var(--u) * 188); top: calc(var(--u) * 620); width: calc(var(--u) * 1545); }
-.about__what > h2 { font-family: var(--font-display); font-size: calc(var(--u) * 30); font-weight: 400; line-height: calc(var(--u) * 38); margin-bottom: calc(var(--u) * 44); }
+.about__what > h2 { text-transform: uppercase; font-family: var(--font-display); font-size: calc(var(--u) * 30); font-weight: 400; line-height: calc(var(--u) * 38); margin-bottom: calc(var(--u) * 44); }
 .about__cols { display: grid; grid-template-columns: repeat(3, calc(var(--u) * 482)); column-gap: calc(var(--u) * 49.5); }
 .what__no { display: block; font-size: calc(var(--u) * 30); line-height: calc(var(--u) * 38); color: var(--purple); margin-bottom: calc(var(--u) * 14); }
-.what h3 { font-size: calc(var(--u) * 40); font-weight: 700; line-height: calc(var(--u) * 38); margin-bottom: calc(var(--u) * 14); }
+.what h3 { text-transform: uppercase; font-size: calc(var(--u) * 40); font-weight: 700; line-height: calc(var(--u) * 38); margin-bottom: calc(var(--u) * 14); }
 .what p { font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 32); }
 .what:nth-child(1) p { max-width: calc(var(--u) * 482); }
 .what:nth-child(2) p { max-width: calc(var(--u) * 461); }
