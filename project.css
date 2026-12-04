@@ -169,9 +169,6 @@ html { scroll-behavior: auto; }
   .p-hero--movo { background: url(assets/movo/hero-m.jpg) center / cover no-repeat, #c9c3b8; }
   .p-title--movo { top: auto; }
   .pg-movo .info { padding: calc(var(--u) * 31) calc(var(--u) * 25); }
-  .pg-movo .info__meta span { display: block; }
-  .pg-movo .info__meta .dot { display: none; }
-  .pg-movo .info__meta b { display: block; }
   .pg-movo .info__meta { margin-bottom: calc(var(--u) * 40); }
   .pg-movo .tile--identify { padding-left: calc(var(--u) * 36); }
   .pg-movo .row--last { height: calc(var(--u) * 261); }
@@ -181,3 +178,7 @@ html { scroll-behavior: auto; }
 
 /* Mobile: menu button (replaces the back arrow) is white over the photo heroes */
 @media (max-width: 800px) { .p-hero--photo .menu-btn { color: #fff; } .p-hero--photo .menu-btn:hover { background: rgba(255,255,255,.18); } }
+
+/* Movo meta: forced line break after the first dot on mobile only (Figma mobile_movo) */
+.br-m { display: none; }
+@media (max-width: 800px) { .br-m { display: inline; } }
