@@ -178,5 +178,7 @@ html { scroll-behavior: auto; }
   .pg-movo .row--last { height: calc(var(--u) * 261); }
   .pg-movo .info + main + .cta { padding-top: calc(var(--u) * 31); }
   .pg-movo .cta { padding-bottom: calc(var(--u) * 31); }
-  .pg-movo .cta__next { padding-top: calc(var(--u) * 26); }
 }
+
+/* Mobile: menu button (replaces the back arrow) is white over the photo heroes */
+@media (max-width: 800px) { .p-hero--photo .menu-btn { color: #fff; } .p-hero--photo .menu-btn:hover { background: rgba(255,255,255,.18); } }
