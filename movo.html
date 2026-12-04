@@ -73,7 +73,7 @@
   <main>
     <div class="row"><video data-d="assets/movo/logo-d.mp4" data-m="assets/movo/logo-m.mp4" poster="assets/movo/poster-logo-d.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
     <div class="row row--split">
-      <div class="cell"><img src="assets/movo/icons.jpg" alt="MOVO icons" loading="lazy"></div>
+      <div class="cell"><img src="assets/movo/icons-3.jpg" alt="MOVO icons" loading="lazy"></div>
       <div class="tile tile--identity" style="--accent:#fe6a3c">
         <h3>A capsule for a logo</h3>
         <p>The stretched O of the logo becomes the shape of the whole interface: capsules, rounded icons and soft corners, in orange, light blue, cream and black.</p>
@@ -91,7 +91,7 @@
       <div class="cell"><img src="assets/movo/woman.jpg" alt="Elegant woman with a MOVO bag in the city" loading="lazy"></div>
       <div class="cell cell--cream"><img src="assets/movo/cart.jpg" alt="MOVO screen on a shopping cart handle" loading="lazy"></div>
     </div>
-    <div class="row row--last"><video data-d="assets/movo/mockup.mp4" data-m="assets/movo/mockup.mp4" poster="assets/movo/poster-mockup.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
+    <div class="row row--last"><video data-d="assets/movo/mockup-d.mp4" data-m="assets/movo/mockup-m.mp4" data-poster-m="assets/movo/poster-mockup-m.jpg" poster="assets/movo/poster-mockup-d.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
   </main>
 
   <section class="cta">
@@ -113,7 +113,7 @@
     <p class="footer__copy">© 2026 Dana Harati</p>
   </footer>
   <script>
-  (function(){var mq=window.matchMedia("(max-width:800px)");document.querySelectorAll("video[data-d]").forEach(function(v){v.src=mq.matches?v.dataset.m:v.dataset.d;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});});})();
+  (function(){var mq=window.matchMedia("(max-width:800px)");document.querySelectorAll("video[data-d]").forEach(function(v){if(mq.matches&&v.dataset.posterM)v.poster=v.dataset.posterM;v.src=mq.matches?v.dataset.m:v.dataset.d;v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});});})();
   </script>
   <script src="menu.js" defer></script>
   <script src="totop.js?v=20261201a" defer></script>
