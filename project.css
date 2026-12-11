@@ -83,7 +83,7 @@ html { scroll-behavior: auto; }
 .cta h2 { font-size: calc(var(--u) * 30); font-weight: 700; line-height: normal; }
 .cta__buttons { display: flex; gap: calc(var(--u) * 24); align-items: center; justify-content: center; }
 /* .btn: see style.css (arrow-reveal button) */
-.cta .btn--solid { --h: 63; --fs: 28; --p: 58; }
+.cta .btn { --h: 63; --fs: 28; --p: 58; }
 .cta__next { padding-top: calc(var(--u) * 60); font-size: calc(var(--u) * 30); line-height: calc(var(--u) * 40); }
 .cta--next-only { padding: calc(var(--u) * 140) 0; }
 .cta--next-only .cta__next { padding-top: 0; }
@@ -124,7 +124,7 @@ html { scroll-behavior: auto; }
   .cta__buttons .btn { flex: none; display: flex; }
   .btn--solid { order: -1; }
   .btn { --h: 38; --fs: 15; --p: 38; }
-  .cta .btn--solid { --h: 46; --fs: 18; --p: 42; }
+  .cta .btn { --h: 46; --fs: 18; --p: 42; }
   .cta__next { padding-top: calc(var(--u) * 13); font-size: calc(var(--u) * 18); line-height: calc(var(--u) * 26); text-align: center; white-space: nowrap; }
   .cta--next-only { padding: calc(var(--u) * 40) 0; }
 }
@@ -171,3 +171,22 @@ html { scroll-behavior: auto; }
 /* Movo meta: forced line break after the first dot on mobile only (Figma mobile_movo) */
 .br-m { display: none; }
 @media (max-width: 800px) { .br-m { display: inline; } }
+
+/* ---------- Michsaf (Figma: desktop_michsaf / EN, mobile_michsaf / EN) ---------- */
+
+.p-hero--michsaf { background: url(assets/michsaf/hero-d.jpg) center / cover no-repeat, #43362c; }
+.p-title--michsaf { top: calc(var(--u) * 665); color: #fff; }
+.tile--white { background: #fff; }
+.tile--black { background: #000; color: #fff; }
+.vm { display: none; }
+.cta--next-only .cta__next:only-child { padding-top: 0; }
+
+@media (max-width: 800px) {
+  .vd { display: none !important; }
+  .vm { display: block; }
+  .vm > .tile { height: calc(var(--u) * 275); }
+  .p-hero--michsaf { background: url(assets/michsaf/hero-m.jpg) center / cover no-repeat, #43362c; }
+  .p-title--michsaf { top: auto; }
+  .pg-michsaf .info { padding: calc(var(--u) * 31) calc(var(--u) * 25); }
+  .pg-michsaf .cta--next-only { padding: calc(var(--u) * 31) 0; }
+}
