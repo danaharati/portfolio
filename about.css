@@ -28,19 +28,8 @@
 .about__intro p { font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 32); }
 .about__buttons { display: flex; align-items: center; gap: calc(var(--u) * 24); padding-top: calc(var(--u) * 12); }
 
-.btn {
-  display: inline-flex; align-items: center; justify-content: center;
-  height: calc(var(--u) * 52); padding: 0 calc(var(--u) * 25);
-  font-family: var(--font-body); font-size: calc(var(--u) * 20); font-weight: 700; line-height: 1; white-space: nowrap;
-  border: calc(var(--u) * 2) solid var(--theme-text); border-radius: calc(var(--u) * 140);
-  transition: background-color .2s, color .2s, opacity .2s;
-}
-.btn:hover { background: var(--theme-text); color: var(--theme-bg); }
-.btn--solid { background: var(--theme-text); color: var(--theme-bg); }
-.btn--solid:hover { opacity: .85; }
-.btn[aria-disabled="true"] { cursor: default; }
-.btn:focus-visible, .round:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
+.round:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .round {
   display: inline-flex; align-items: center; justify-content: center;
   width: calc(var(--u) * 52); height: calc(var(--u) * 52);
@@ -74,8 +63,9 @@
   .about__intro { width: auto; padding: calc(var(--u) * 32) calc(var(--u) * 24) 0; gap: calc(var(--u) * 16); }
   .about__intro h2 { font-size: calc(var(--u) * 30); line-height: calc(var(--u) * 38); }
   .about__intro p { font-size: calc(var(--u) * 16); line-height: calc(var(--u) * 26); }
-  .about__buttons { gap: calc(var(--u) * 8); padding-top: calc(var(--u) * 8); }
-  .btn { height: calc(var(--u) * 41); padding: 0 calc(var(--u) * 16); font-size: calc(var(--u) * 15); }
+  .about__buttons { flex-wrap: wrap; row-gap: calc(var(--u) * 8); column-gap: calc(var(--u) * 8); padding-top: calc(var(--u) * 8); }
+  .about__buttons .btn:nth-child(2) { order: 4; }
+  .about__buttons .btn { --h: 41; --fs: 15; --p: 40; }
   .round { width: calc(var(--u) * 42); height: calc(var(--u) * 42); }
   .round svg { width: calc(var(--u) * 20); height: calc(var(--u) * 20); }
 
