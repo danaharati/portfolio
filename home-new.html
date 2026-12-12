@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dana Harati — Home (new, draft)</title>
+  <meta name="description" content="Brand, UX/UI and motion. Designed with precision.">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fef4f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d083f" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dana Harati">
+  <meta property="og:title" content="Dana Harati — Design beyond the screen">
+  <meta property="og:description" content="Brand, UX/UI and motion. Designed with precision.">
+  <meta property="og:url" content="https://danaharati.github.io/portfolio/">
+  <meta property="og:image" content="https://danaharati.github.io/portfolio/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="620">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dana Harati — Design beyond the screen">
+  <meta name="twitter:description" content="Brand, UX/UI and motion. Designed with precision.">
+  <meta name="twitter:image" content="https://danaharati.github.io/portfolio/assets/og-image.jpg">
+  <meta name="color-scheme" content="light dark">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Special+Gothic+Expanded+One&family=Heebo:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261212d">
+  <link rel="stylesheet" href="menu.css?v=20261212d">
+  <link rel="stylesheet" href="home-new.css?v=1">
+  <script>
+    /* apply the saved theme before first paint */
+    document.documentElement.classList.add("js");
+    try { var t = localStorage.getItem("theme"); if (t === "day" || t === "night") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="mmenu" id="mobile-menu" aria-hidden="true" aria-label="Menu" role="dialog">
+    <a href="index.html" class="mmenu__logo" aria-label="Dana Harati — home"><img class="themed" src="assets/logo.svg" alt="Dana Harati" width="351" height="101"></a>
+    <button class="mmenu__close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <ul class="mmenu__links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about-new.html">About Me</a></li>
+      <li><a href="plantie.html">Plantie</a></li>
+      <li><a href="michsaf.html">Michsaf</a></li>
+      <li><a href="ytong.html">Ytong Catalog</a></li>
+      <li><a href="footvolley.html">Footvolley Club</a></li>
+      <li><a href="movo.html">Movo</a></li>
+    </ul>
+    <div class="mmenu__social">
+      <a class="mmenu__round" href="mailto:dana.harati@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+      <a class="mmenu__round" href="https://www.instagram.com/dana_harati" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      <a class="mmenu__round" href="https://www.linkedin.com/in/dana-harati-5a9976259" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      <a class="mmenu__cv" href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener" download="Dana-Harati-CV.pdf">CV</a>
+    </div>
+  </div>
+  <header class="hero hero--home">
+    <div class="dots" aria-hidden="true"></div>
+    <canvas class="trail" aria-hidden="true"></canvas>
+
+
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 1.5h22M1 8h22M1 14.5h22"/></svg></button>
+    <a href="index.html" class="logo" aria-label="Dana Harati — home"><img class="themed" src="assets/logo.svg" alt="Dana Harati" width="413" height="119"></a>
+
+    <img class="float float--pen" src="assets/pen.png" alt="" width="318" height="1588">
+
+    <h1><span class="hero__design" id="hello" aria-label="HELLO"><span class="hl" aria-hidden="true">H</span><span class="hl" aria-hidden="true">E</span><span class="hl" aria-hidden="true">L</span><span class="hl" aria-hidden="true">L</span><span class="hl" aria-hidden="true">O</span></span> <span class="hero__beyond"><span class="w">I'M DANA.</span></span></h1>
+
+    <img class="float float--cursor" src="assets/cursor.png" alt="" width="749" height="821">
+
+    <p class="tagline">Brand, UX/UI and motion. Designed with precision.</p>
+
+    <a href="#projects" class="scroll-down" aria-label="Scroll to projects"><img class="themed" src="assets/arrow-down.svg" alt="" width="15" height="33"></a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#projects">Projects</a><a href="about-new.html">About Me</a>
+    </nav>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="wave" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB"><feTurbulence id="wave-turb" type="fractalNoise" baseFrequency="0.004 0.012" numOctaves="1" seed="3" result="n"/><feDisplacementMap id="wave-disp" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+  </header>
+
+  <div class="sheet"><main id="projects" class="projects">
+    <a class="card card--white card--michsaf card--hover-video" href="michsaf.html">
+      <video class="card__media" src="assets/michsaf-cover.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
+      <img class="card__logo card__poster" src="assets/michsaf-logo.svg" alt="Michsaf" width="723" height="643">
+      <span class="card__label"><picture><source media="(max-width:800px)" srcset="assets/arrow-left-m.svg"><img src="assets/arrow-left.svg" alt="" width="33" height="15"></picture><span>Michsaf</span></span>
+    </a>
+    <a class="card card--white card--footvolley card--hover-video" href="footvolley.html">
+      <video class="card__media" src="assets/footvolley-cover.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
+      <img class="card__media card__poster" src="assets/footvolley-poster.jpg" alt="">
+      <span class="card__label"><picture><source media="(max-width:800px)" srcset="assets/arrow-left-m.svg"><img src="assets/arrow-left.svg" alt="" width="33" height="15"></picture><span>Footvolley Club</span></span>
+    </a>
+    <a class="card card--white card--movo card--hover-video" href="movo.html">
+      <video class="card__media" src="assets/movo-cover.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
+      <img class="card__media card__poster" src="assets/movo-cover.jpg" alt="Movo">
+      <span class="card__label"><picture><source media="(max-width:800px)" srcset="assets/arrow-left-m.svg"><img src="assets/arrow-left.svg" alt="" width="33" height="15"></picture><span>Movo</span></span>
+    </a>
+    <a class="card card--white card--hover-video card--plantie" href="plantie.html">
+      <video class="card__media" src="assets/plantie-white.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
+      <img class="card__media card__poster" src="assets/plantie-poster.jpg" alt="">
+      <span class="card__label"><picture><source media="(max-width:800px)" srcset="assets/arrow-left-m.svg"><img src="assets/arrow-left.svg" alt="" width="33" height="15"></picture><span>Plantie</span></span>
+    </a>
+    <a class="card card--ytong" href="ytong.html">
+      <img class="card__media" src="assets/ytong-cover.jpg" alt="" loading="lazy">
+      <span class="card__label"><picture><source media="(max-width:800px)" srcset="assets/arrow-left-m.svg"><img src="assets/arrow-left.svg" alt="" width="33" height="15"></picture><span>Ytong Catalog</span></span>
+    </a>
+    <!-- Hidden until they have a cover and a page (restore by moving back out of the comment):
+    <a class="card" href="#supermarket-cart">
+      <span class="card__label"><picture><source media="(max-width:800px)" srcset="assets/arrow-left-m.svg"><img src="assets/arrow-left.svg" alt="" width="33" height="15"></picture><span>עגלת סופר</span></span>
+    </a>
+    <a class="card" href="#buchman-feder">
+      <span class="card__label"><picture><source media="(max-width:800px)" srcset="assets/arrow-left-m.svg"><img src="assets/arrow-left.svg" alt="" width="33" height="15"></picture><span>בוכמן פדר</span></span>
+    </a>
+    -->
+  </main></div>
+
+  <footer class="footer footer--home">
+    <div class="dots" aria-hidden="true"></div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span>
+        <span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span>
+      </div>
+    </div>
+    <nav class="flinks flinks--a" aria-label="Footer"><a href="#projects">Projects</a><a href="about-new.html">About Me</a><a href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener">CV</a></nav>
+    <nav class="flinks flinks--b" aria-label="Contact"><a href="mailto:dana.harati@gmail.com">Email</a><a href="https://www.linkedin.com/in/dana-harati-5a9976259" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/dana_harati" target="_blank" rel="noopener">Instagram</a></nav>
+    <p class="footer__copy">© 2026 Dana Harati</p>
+  </footer>
+  <script src="theme.js"></script>
+  <script src="menu.js"></script>
+  <script>
+    /* project cards rise in as they enter the screen */
+    (function () {
+      var cards = document.querySelectorAll(".card");
+      if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        cards.forEach(function (c) { c.classList.add("is-in"); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+      cards.forEach(function (c) { io.observe(c); });
+    })();
+
+    /* cards with a hover video: the logo still shows until you hover, then the animation plays from the start */
+    (function () {
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      var canHover = matchMedia("(hover: hover) and (pointer: fine)").matches;
+      document.querySelectorAll(".card--hover-video").forEach(function (card) {
+        var v = card.querySelector("video");
+        function start() { v.currentTime = 0; var p = v.play(); if (p && p.catch) p.catch(function () {}); card.classList.add("is-playing"); }
+        function stop() { card.classList.remove("is-playing"); v.pause(); }
+        v.addEventListener("ended", function () { card.classList.remove("is-playing"); });
+        if (canHover) {
+          card.addEventListener("pointerenter", start);
+          card.addEventListener("pointerleave", stop);
+          card.addEventListener("focus", start);
+          card.addEventListener("blur", stop);
+        } else if ("IntersectionObserver" in window) {
+          /* phones have no hover: play once when the card is mostly on screen */
+          new IntersectionObserver(function (es) {
+            es.forEach(function (e) { if (e.isIntersecting) start(); else stop(); });
+          }, { threshold: 0.7 }).observe(card);
+        }
+      });
+    })();
+  </script>
+  <script src="home-new.js?v=1" defer></script>
+  <script src="totop.js?v=20261201a" defer></script>
+  <script src="widow.js" defer></script>
+</body>
+</html>

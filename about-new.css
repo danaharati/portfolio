@@ -1,0 +1,36 @@
+/* New About page (draft) — Figma: desktop_about (365:177) + mobile_about (367:380). Loads after home-new.css. */
+.sheet { padding-top: 0; }
+.aboutnew { position: relative; height: calc(var(--u) * 1116); }   /* page y 896 → 2012 */
+.an-title { position: absolute; left: calc(var(--u) * 222); top: calc(var(--u) * 221); width: calc(var(--u) * 723); font-family: var(--font-display); font-weight: 400; font-size: calc(var(--u) * 80); line-height: calc(var(--u) * 104); }
+.an-text { position: absolute; left: calc(var(--u) * 1011); top: calc(var(--u) * 246); width: calc(var(--u) * 686); display: flex; flex-direction: column; gap: calc(var(--u) * 20); }
+.an-text p { font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 32); }
+.about__buttons { display: flex; align-items: center; gap: calc(var(--u) * 24); padding-top: calc(var(--u) * 12); }
+.round { flex: none; display: inline-flex; align-items: center; justify-content: center; width: calc(var(--u) * 52); height: calc(var(--u) * 52); border-radius: 50%; background: var(--theme-text); color: var(--theme-bg); transition: opacity .2s, transform .2s; }
+.round svg { width: calc(var(--u) * 24); height: calc(var(--u) * 24); }
+.round:hover { opacity: .85; transform: translateY(-2px); }
+.round:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.what { position: absolute; top: calc(var(--u) * 738); }
+.what--1 { left: calc(var(--u) * 222); width: calc(var(--u) * 482); }
+.what--2 { left: calc(var(--u) * 773); width: calc(var(--u) * 461); }
+.what--3 { left: calc(var(--u) * 1274); width: calc(var(--u) * 423); }
+.what__no { display: block; font-size: calc(var(--u) * 40); line-height: calc(var(--u) * 60); color: var(--purple); }
+.what h3 { font-size: calc(var(--u) * 44); font-weight: 600; line-height: calc(var(--u) * 56); margin-top: calc(var(--u) * 7); }
+.what p { font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 32); margin-top: calc(var(--u) * -4); }
+
+@media (max-width: 800px) {
+  .hero--home .tagline { top: calc(var(--u) * 290); width: calc(var(--u) * 214); left: 50%; right: auto; transform: translateX(-50%); }
+  .aboutnew { height: auto; display: flex; flex-direction: column; padding: calc(var(--u) * 32) calc(var(--u) * 24) calc(var(--u) * 64); gap: calc(var(--u) * 16); }
+  .an-title, .an-text, .what { position: static; width: auto; }
+  .an-title { font-size: calc(var(--u) * 30); line-height: calc(var(--u) * 38); }
+  .an-text { gap: calc(var(--u) * 16); }
+  .an-text p { font-size: calc(var(--u) * 16); line-height: calc(var(--u) * 26); }
+  .about__buttons { flex-wrap: wrap; row-gap: calc(var(--u) * 8); column-gap: calc(var(--u) * 8); padding-top: calc(var(--u) * 8); }
+  .about__buttons .btn:nth-child(2) { order: 4; }
+  .about__buttons .btn { --h: 41; --fs: 15; --p: 40; }
+  .round { width: calc(var(--u) * 42); height: calc(var(--u) * 42); }
+  .round svg { width: calc(var(--u) * 20); height: calc(var(--u) * 20); }
+  .what { margin-top: calc(var(--u) * 12); }
+  .what__no { font-size: calc(var(--u) * 22); line-height: calc(var(--u) * 28); margin-bottom: calc(var(--u) * 10); }
+  .what h3 { font-size: calc(var(--u) * 26); line-height: calc(var(--u) * 34); margin: 0 0 calc(var(--u) * 10); }
+  .what p { font-size: calc(var(--u) * 16); line-height: calc(var(--u) * 26); margin: 0; }
+}
