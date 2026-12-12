@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dana Harati — Home (new, draft)</title>
+  <title>Dana Harati — Design beyond the screen</title>
   <meta name="description" content="Brand, UX/UI and motion. Designed with precision.">
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://danaharati.github.io/portfolio/">
   <meta name="theme-color" content="#fef4f0" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0d083f" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
@@ -31,7 +31,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Special+Gothic+Expanded+One&family=Heebo:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261212d">
   <link rel="stylesheet" href="menu.css?v=20261212d">
-  <link rel="stylesheet" href="home-new.css?v=1">
   <script>
     /* apply the saved theme before first paint */
     document.documentElement.classList.add("js");
@@ -44,7 +43,7 @@
     <button class="mmenu__close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
     <ul class="mmenu__links">
       <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="about-new.html">About Me</a></li>
+      <li><a href="about.html">About Me</a></li>
       <li><a href="plantie.html">Plantie</a></li>
       <li><a href="michsaf.html">Michsaf</a></li>
       <li><a href="ytong.html">Ytong Catalog</a></li>
@@ -58,17 +57,19 @@
       <a class="mmenu__cv" href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener" download="Dana-Harati-CV.pdf">CV</a>
     </div>
   </div>
-  <header class="hero hero--home">
-    <div class="dots" aria-hidden="true"></div>
-    <canvas class="trail" aria-hidden="true"></canvas>
-
+  <header class="hero">
+    <button class="theme-toggle" type="button" aria-label="Switch between day and night mode">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+    </button>
 
     <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 1.5h22M1 8h22M1 14.5h22"/></svg></button>
+
     <a href="index.html" class="logo" aria-label="Dana Harati — home"><img class="themed" src="assets/logo.svg" alt="Dana Harati" width="413" height="119"></a>
 
     <img class="float float--pen" src="assets/pen.png" alt="" width="318" height="1588">
 
-    <h1><span class="hero__design" id="hello" aria-label="HELLO"><span class="hl" aria-hidden="true">H</span><span class="hl" aria-hidden="true">E</span><span class="hl" aria-hidden="true">L</span><span class="hl" aria-hidden="true">L</span><span class="hl" aria-hidden="true">O</span></span> <span class="hero__beyond"><span class="w">I'M DANA.</span></span></h1>
+    <h1><span class="hero__design">DESIGN</span> <span class="hero__beyond"><span class="w">BEYOND</span> <span class="w">THE</span> <span class="w">SCREEN</span></span></h1>
 
     <img class="float float--cursor" src="assets/cursor.png" alt="" width="749" height="821">
 
@@ -77,12 +78,11 @@
     <a href="#projects" class="scroll-down" aria-label="Scroll to projects"><img class="themed" src="assets/arrow-down.svg" alt="" width="15" height="33"></a>
 
     <nav class="nav" aria-label="Main">
-      <a href="#projects">Projects</a><a href="about-new.html">About Me</a>
+      <a href="#projects">Projects</a><a href="about.html">About Me</a>
     </nav>
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="wave" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB"><feTurbulence id="wave-turb" type="fractalNoise" baseFrequency="0.004 0.012" numOctaves="1" seed="3" result="n"/><feDisplacementMap id="wave-disp" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
   </header>
 
-  <div class="sheet"><main id="projects" class="projects">
+  <main id="projects" class="projects">
     <a class="card card--white card--michsaf card--hover-video" href="michsaf.html">
       <video class="card__media" src="assets/michsaf-cover.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
       <img class="card__logo card__poster" src="assets/michsaf-logo.svg" alt="Michsaf" width="723" height="643">
@@ -115,23 +115,60 @@
       <span class="card__label"><picture><source media="(max-width:800px)" srcset="assets/arrow-left-m.svg"><img src="assets/arrow-left.svg" alt="" width="33" height="15"></picture><span>בוכמן פדר</span></span>
     </a>
     -->
-  </main></div>
+  </main>
 
-  <footer class="footer footer--home">
-    <div class="dots" aria-hidden="true"></div>
+  <footer class="footer">
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
         <span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span>
         <span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span>
       </div>
     </div>
-    <nav class="flinks flinks--a" aria-label="Footer"><a href="#projects">Projects</a><a href="about-new.html">About Me</a><a href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener">CV</a></nav>
-    <nav class="flinks flinks--b" aria-label="Contact"><a href="mailto:dana.harati@gmail.com">Email</a><a href="https://www.linkedin.com/in/dana-harati-5a9976259" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/dana_harati" target="_blank" rel="noopener">Instagram</a></nav>
+    <p class="footer__links"><a href="mailto:dana.harati@gmail.com">Email</a> | <a href="https://www.linkedin.com/in/dana-harati-5a9976259" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://www.instagram.com/dana_harati" target="_blank" rel="noopener">Instagram</a> | <a href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener">CV</a></p>
     <p class="footer__copy">© 2026 Dana Harati</p>
   </footer>
   <script src="theme.js"></script>
   <script src="menu.js"></script>
   <script>
+    /* the pen and the cursor drift gently with the mouse, at different depths */
+    (function () {
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+      var layers = [
+        { el: document.querySelector(".float--pen"),    depth: -34 },  /* design px; negative = moves against the mouse */
+        { el: document.querySelector(".float--cursor"), depth:  48 }
+      ];
+      var target = { x: 0, y: 0 }, pos = { x: 0, y: 0 };
+      addEventListener("pointermove", function (e) {
+        target.x = (e.clientX / innerWidth  - 0.5) * 2;   /* -1 … 1 */
+        target.y = (e.clientY / innerHeight - 0.5) * 2;
+      });
+      document.addEventListener("pointerleave", function () { target.x = 0; target.y = 0; });
+      (function tick() {
+        pos.x += (target.x - pos.x) * 0.07;               /* easing */
+        pos.y += (target.y - pos.y) * 0.07;
+        var u = innerWidth / 1920;
+        layers.forEach(function (l) {
+          l.el.style.translate = (pos.x * l.depth * u) + "px " + (pos.y * l.depth * u) + "px";
+        });
+        requestAnimationFrame(tick);
+      })();
+    })();
+
+    /* DESIGN is slower than the page on scroll, and its gradient fades out as you leave the hero */
+    (function () {
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      var el = document.querySelector(".hero__design"), ticking = false;
+      function update() {
+        ticking = false;
+        var y = Math.max(0, scrollY), p = Math.min(1, y / (innerWidth / 1920 * 700));
+        el.style.translate = "0 " + (y * 0.35) + "px";
+        el.style.setProperty("--fade", p.toFixed(3));
+      }
+      addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+      update();
+    })();
+
     /* project cards rise in as they enter the screen */
     (function () {
       var cards = document.querySelectorAll(".card");
@@ -170,7 +207,6 @@
       });
     })();
   </script>
-  <script src="home-new.js?v=1" defer></script>
   <script src="totop.js?v=20261201a" defer></script>
   <script src="widow.js" defer></script>
 </body>

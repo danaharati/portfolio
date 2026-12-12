@@ -29,10 +29,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Special+Gothic+Expanded+One&family=Heebo:wght@400&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261212d">
   <link rel="stylesheet" href="menu.css?v=20261212d">
-  <link rel="stylesheet" href="about.css?v=20261212d">
+  <link rel="stylesheet" href="home-new.css?v=1">
+  <link rel="stylesheet" href="about-new.css?v=1">
   <script>
     /* apply the saved theme before first paint */
     document.documentElement.classList.add("js");
@@ -59,108 +59,64 @@
       <a class="mmenu__cv" href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener" download="Dana-Harati-CV.pdf">CV</a>
     </div>
   </div>
-  <header class="hero hero--about">
-    <button class="theme-toggle" type="button" aria-label="Switch between day and night mode">
-      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
-      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
-    </button>
+  <header class="hero hero--home">
+    <div class="dots" aria-hidden="true"></div>
+    <canvas class="trail" aria-hidden="true"></canvas>
 
 
     <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 1.5h22M1 8h22M1 14.5h22"/></svg></button>
     <a href="index.html" class="logo" aria-label="Dana Harati — home"><img class="themed" src="assets/logo.svg" alt="Dana Harati" width="413" height="119"></a>
 
-    <h1><span class="hero__design">HELLO</span> <span class="hero__beyond"><span class="w">I'M DANA.</span></span></h1>
+    <img class="float float--pen" src="assets/pen.png" alt="" width="318" height="1588">
 
-    <p class="tagline">From brand identity to interface to motion, one consistent visual language</p>
+    <h1><span class="hero__design" id="hello" aria-label="HELLO"><span class="hl" aria-hidden="true">H</span><span class="hl" aria-hidden="true">E</span><span class="hl" aria-hidden="true">L</span><span class="hl" aria-hidden="true">L</span><span class="hl" aria-hidden="true">O</span></span> <span class="hero__beyond"><span class="w">I'M DANA.</span></span></h1>
+
+    <img class="float float--cursor" src="assets/cursor.png" alt="" width="749" height="821">
+
+    <p class="tagline">Brand, UX/UI and motion. Designed with precision.</p>
+
+    <a href="#about-body" class="scroll-down" aria-label="Scroll to projects"><img class="themed" src="assets/arrow-down.svg" alt="" width="15" height="33"></a>
 
     <nav class="nav" aria-label="Main">
       <a href="index.html#projects">Projects</a><a href="about.html" aria-current="page">About Me</a>
     </nav>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="wave" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB"><feTurbulence id="wave-turb" type="fractalNoise" baseFrequency="0.004 0.012" numOctaves="1" seed="3" result="n"/><feDisplacementMap id="wave-disp" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
   </header>
 
-  <main class="about">
-    <div class="about__decor" aria-hidden="true">
-      <span class="orb orb--1"></span><span class="orb orb--2"></span><span class="orb orb--3"></span>
-      <img class="float float--cursor" src="assets/cursor.png" alt="" width="749" height="821">
-      <img class="float float--pen" src="assets/pen.png" alt="" width="318" height="1588">
-    </div>
-
-    <section class="about__intro">
-      <h2>Nice to Meet You!</h2>
-      <p>I'm a brand, UX/UI and motion designer. I build brand identities and a consistent visual language across digital, social, print and retail, design websites, apps and landing pages, from wireframes to polished interfaces.</p>
-      <p>I work as a brand and marketing designer at IDEA Branding &amp; Advertising, and recently completed a UX/UI course with a specialization in AI product design at John Bryce, with honors.</p>
-      <div class="about__buttons">
-        <a class="btn btn--solid" href="mailto:dana.harati@gmail.com"><span class="btn__inner">Get in touch</span><span class="btn__circle" aria-hidden="true"><span>→</span></span></a>
-        <a class="btn" href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener" download="Dana-Harati-CV.pdf"><span class="btn__inner">Download my CV (PDF)</span><span class="btn__circle" aria-hidden="true"><span>→</span></span></a>
-        <a class="round" href="https://www.instagram.com/dana_harati" target="_blank" rel="noopener" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-        </a>
-        <a class="round" href="https://www.linkedin.com/in/dana-harati-5a9976259" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-        </a>
-      </div>
-    </section>
-
-    <section class="about__what">
-      <h2>What I do</h2>
-      <div class="about__cols">
-        <div class="what">
-          <span class="what__no">01</span>
-          <h3>Branding &amp; identity</h3>
-          <p>Brand identities and a consistent visual language across digital, social, print and retail.</p>
-        </div>
-        <div class="what">
-          <span class="what__no">02</span>
-          <h3>UX/UI</h3>
-          <p>Websites, apps and landing pages, from wireframes to polished interfaces and thoughtful user experiences.</p>
-        </div>
-        <div class="what">
-          <span class="what__no">03</span>
-          <h3>Motion</h3>
-          <p>Animation and motion in After Effects that gives interfaces and brand content life.</p>
+  <div class="sheet"><main id="about-body" class="aboutnew">
+      <h2 class="an-title">Nice to<br>Meet You!</h2>
+      <div class="an-text">
+        <p>I'm a brand, UX/UI and motion designer. I build brand identities and a consistent visual language across digital, social, print and retail, design websites, apps and landing pages, from wireframes to polished interfaces.</p>
+        <p>I work as a brand and marketing designer at IDEA Branding &amp; Advertising, and recently completed a UX/UI course with a specialization in AI product design at John Bryce, with honors.</p>
+        <div class="about__buttons">
+          <a class="btn btn--solid" href="mailto:dana.harati@gmail.com"><span class="btn__inner">Get in touch</span><span class="btn__circle" aria-hidden="true"><span>→</span></span></a>
+          <a class="btn" href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener" download="Dana-Harati-CV.pdf"><span class="btn__inner">Download my CV (PDF)</span><span class="btn__circle" aria-hidden="true"><span>→</span></span></a>
+          <a class="round" href="https://www.instagram.com/dana_harati" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a class="round" href="https://www.linkedin.com/in/dana-harati-5a9976259" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
         </div>
       </div>
-    </section>
+      <div class="what what--1"><span class="what__no">01</span><h3>Branding &amp; identity</h3><p>Brand identities and a consistent visual language across digital, social, print and retail.</p></div>
+      <div class="what what--2"><span class="what__no">02</span><h3>UX/UI</h3><p>Websites, apps and landing pages, from wireframes to polished interfaces and thoughtful user experiences.</p></div>
+      <div class="what what--3"><span class="what__no">03</span><h3>Motion</h3><p>Animation and motion in After Effects that gives interfaces and brand content life.</p></div>
+    </main></div>
 
-  </main>
-  <footer class="footer">
+  <footer class="footer footer--home">
+    <div class="dots" aria-hidden="true"></div>
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
         <span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span>
         <span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span><span>LET'S TALK</span>
       </div>
     </div>
-    <p class="footer__links"><a href="mailto:dana.harati@gmail.com">Email</a> | <a href="https://www.linkedin.com/in/dana-harati-5a9976259" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://www.instagram.com/dana_harati" target="_blank" rel="noopener">Instagram</a> | <a href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener">CV</a></p>
+    <nav class="flinks flinks--a" aria-label="Footer"><a href="index.html#projects">Projects</a><a href="about.html" aria-current="page">About Me</a><a href="assets/Dana-Harati-CV.pdf" target="_blank" rel="noopener">CV</a></nav>
+    <nav class="flinks flinks--b" aria-label="Contact"><a href="mailto:dana.harati@gmail.com">Email</a><a href="https://www.linkedin.com/in/dana-harati-5a9976259" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/dana_harati" target="_blank" rel="noopener">Instagram</a></nav>
     <p class="footer__copy">© 2026 Dana Harati</p>
   </footer>
   <script src="theme.js"></script>
   <script src="menu.js"></script>
   <script>
-    /* the pen and the cursor drift gently with the mouse, at different depths */
-    (function () {
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-      var layers = [
-        { el: document.querySelector(".float--pen"),    depth: -34 },  /* design px; negative = moves against the mouse */
-        { el: document.querySelector(".float--cursor"), depth:  48 }
-      ];
-      var target = { x: 0, y: 0 }, pos = { x: 0, y: 0 };
-      addEventListener("pointermove", function (e) {
-        target.x = (e.clientX / innerWidth  - 0.5) * 2;   /* -1 … 1 */
-        target.y = (e.clientY / innerHeight - 0.5) * 2;
-      });
-      document.addEventListener("pointerleave", function () { target.x = 0; target.y = 0; });
-      (function tick() {
-        pos.x += (target.x - pos.x) * 0.07;               /* easing */
-        pos.y += (target.y - pos.y) * 0.07;
-        var u = innerWidth / 1920;
-        layers.forEach(function (l) {
-          l.el.style.translate = (pos.x * l.depth * u) + "px " + (pos.y * l.depth * u) + "px";
-        });
-        requestAnimationFrame(tick);
-      })();
-    })();
   </script>
+  <script src="home-new.js?v=1" defer></script>
   <script src="totop.js?v=20261201a" defer></script>
   <script src="widow.js" defer></script>
 </body>
