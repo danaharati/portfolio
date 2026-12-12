@@ -22,7 +22,7 @@
   /* Type (Figma text styles) */
   --purple: #9747ff;
   --font-display: "Special Gothic Expanded One", "Arial Black", sans-serif;
-  --font-body: "Google Sans", "Heebo", system-ui, sans-serif;
+  --font-body: "Poppins", "Heebo", system-ui, sans-serif;
 }
 
 /* Theme (Figma: Theme → Night) — follows the system, or force with <html data-theme="night|day"> */
@@ -281,10 +281,10 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
   position: absolute;
   z-index: 1;
   right: calc(var(--u) * 42);
-  bottom: calc(var(--u) * 32);
+  bottom: calc(var(--u) * 25);
   display: flex;
   align-items: center;
-  gap: calc(var(--u) * 17);
+  gap: calc(var(--u) * 30);
   direction: ltr;
   font-size: calc(var(--u) * 30);
   line-height: normal;
@@ -351,7 +351,7 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
   .logo { top: calc(var(--u) * 16); width: calc(var(--u) * 150); height: calc(var(--u) * 43.2); }
   .theme-toggle { top: calc(var(--u) * 18); right: calc(var(--u) * 15.9); width: calc(var(--u) * 39); height: calc(var(--u) * 39); }
   .nav { display: none; }
-  .about-btn { position: absolute; z-index: 2; top: calc(var(--u) * 22); left: calc(var(--u) * 16); display: flex; align-items: center; height: calc(var(--u) * 31); padding: 0 calc(var(--u) * 15); border: calc(var(--u) * 2) solid var(--theme-text); border-radius: calc(var(--u) * 140); font-family: var(--font-body); font-size: calc(var(--u) * 12); font-weight: 700; line-height: normal; white-space: nowrap; color: var(--theme-text); transition: background-color .2s, color .2s; }
+  .about-btn { position: absolute; z-index: 2; top: calc(var(--u) * 22); left: calc(var(--u) * 16); display: flex; align-items: center; height: calc(var(--u) * 31); padding: 0 calc(var(--u) * 15); border: calc(var(--u) * 2) solid var(--theme-text); border-radius: calc(var(--u) * 140); font-family: var(--font-body); font-size: calc(var(--u) * 12); font-weight: 600; line-height: normal; white-space: nowrap; color: var(--theme-text); transition: background-color .2s, color .2s; }
   .about-btn:hover { background: var(--theme-text); color: var(--theme-bg); }
   .about-btn:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
   .back { position: absolute; z-index: 3; top: calc(var(--u) * 18); left: calc(var(--u) * 15.9); display: flex; align-items: center; justify-content: center; width: calc(var(--u) * 39); height: calc(var(--u) * 39); color: var(--theme-text); }
@@ -366,8 +366,8 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
   .float--cursor { left: calc(var(--u) * 302); top: calc(var(--u) * 283); width: calc(var(--u) * 66); height: calc(var(--u) * 72); }
   .projects { grid-template-columns: calc(var(--u) * 342); row-gap: calc(var(--u) * 20); padding-bottom: calc(var(--u) * 42); }
   .card { height: calc(var(--u) * 304); border-radius: calc(var(--u) * 16); }
-  .card__label { right: calc(var(--u) * 20); bottom: calc(var(--u) * 16); gap: calc(var(--u) * 9); font-size: calc(var(--u) * 18); line-height: calc(var(--u) * 24); }
-  .card__label img { width: calc(var(--u) * 32); height: calc(var(--u) * 14.5); }
+  .card__label { right: calc(var(--u) * 20); bottom: calc(var(--u) * 14); gap: calc(var(--u) * 15); font-size: calc(var(--u) * 18); line-height: calc(var(--u) * 26); }
+  .card__label img { width: calc(var(--u) * 21); height: calc(var(--u) * 12); }
   .footer { height: calc(var(--u) * 190); }
   .marquee { top: calc(var(--u) * 30); }
   .marquee__track span { font-size: calc(var(--u) * 28); line-height: calc(var(--u) * 32); padding-right: calc(var(--u) * 44); }
@@ -422,7 +422,7 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
   height: calc(var(--u) * var(--h));
   border: 0; background: none; padding: 0;
   color: var(--theme-bg);
-  font-family: var(--font-body); font-size: calc(var(--u) * var(--fs)); font-weight: 700; line-height: 1;
+  font-family: var(--font-body); font-size: calc(var(--u) * var(--fs)); font-weight: 600; line-height: 1;
   cursor: pointer;
   transition: scale .3s cubic-bezier(.165, .84, .44, 1);
 }

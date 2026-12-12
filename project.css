@@ -41,7 +41,7 @@ html { scroll-behavior: auto; }
 /* ---------- מידע ---------- */
 .info { padding: calc(var(--u) * 110) calc(var(--u) * 274) calc(var(--u) * 110) calc(var(--u) * 280); }
 .info__meta { margin-bottom: calc(var(--u) * 40); font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 28); }
-.info__meta, .info__meta b { font-weight: 700; }
+.info__meta, .info__meta b { font-weight: 600; }
 .info__meta .dot { margin: 0 calc(var(--u) * 14); }
 .info__cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: calc(var(--u) * 66); }
 .info__body { font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 32); }
@@ -73,19 +73,19 @@ html { scroll-behavior: auto; }
   text-align: left;
 }
 .tile::before { content: ""; width: calc(var(--u) * 64); height: calc(var(--u) * 6); margin-bottom: calc(var(--u) * 36); background: var(--accent); }
-.tile h3 { max-width: calc(var(--u) * 580); font-size: calc(var(--u) * 44); line-height: calc(var(--u) * 56); font-weight: 700; }
+.tile h3 { max-width: calc(var(--u) * 580); font-size: calc(var(--u) * 44); line-height: calc(var(--u) * 56); font-weight: 600; }
 .tile p { max-width: calc(var(--u) * 605); margin-top: calc(var(--u) * 20); font-size: calc(var(--u) * 24); line-height: calc(var(--u) * 36); }
 .tile--dark { background: #1d1d1b; color: #fff; }
 .tile--green { background: #0f4a2a; color: #fff; }
 
 /* ---------- CTA ---------- */
-.cta { display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 40); padding: calc(var(--u) * 140) 0 calc(var(--u) * 160); text-align: center; }
-.cta h2 { font-size: calc(var(--u) * 30); font-weight: 700; line-height: normal; }
+.cta { display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 40); padding: calc(var(--u) * 140) 0 calc(var(--u) * 145); text-align: center; }
+.cta h2 { font-size: calc(var(--u) * 30); font-weight: 600; line-height: normal; }
 .cta__buttons { display: flex; gap: calc(var(--u) * 24); align-items: center; justify-content: center; }
 /* .btn: see style.css (arrow-reveal button) */
 .cta .btn { --h: 63; --fs: 28; --p: 58; }
-.cta__next { padding-top: calc(var(--u) * 60); font-size: calc(var(--u) * 30); line-height: calc(var(--u) * 40); }
-.cta--next-only { padding: calc(var(--u) * 140) 0; }
+.cta__next { padding-top: calc(var(--u) * 60); font-size: calc(var(--u) * 30); line-height: calc(var(--u) * 45); }
+.cta--next-only { padding: calc(var(--u) * 140) 0 calc(var(--u) * 145); }
 .cta--next-only .cta__next { padding-top: 0; }
 .cta__next:hover { text-decoration: underline; text-underline-offset: .2em; }
 .cta__next:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
@@ -97,7 +97,7 @@ html { scroll-behavior: auto; }
   .p-title { right: calc(var(--u) * 24); bottom: calc(var(--u) * 28); font-size: calc(var(--u) * 30); line-height: 1.2; }
   .p-title--plantie, .p-title--ytong, .p-title--foot { top: auto; }
 
-  .info { padding: calc(var(--u) * 40) calc(var(--u) * 25); }
+  .info { padding: calc(var(--u) * 31) calc(var(--u) * 25); }
   .info__meta { margin-bottom: calc(var(--u) * 20); font-size: calc(var(--u) * 14); line-height: calc(var(--u) * 20); }
   .info__meta .dot { margin: 0 calc(var(--u) * 6); }
   .info__cols { display: block; }
@@ -117,8 +117,8 @@ html { scroll-behavior: auto; }
   .tile h3 { max-width: none; font-size: calc(var(--u) * 26); line-height: calc(var(--u) * 34); }
   .tile p { max-width: none; margin-top: calc(var(--u) * 10); font-size: calc(var(--u) * 16); line-height: calc(var(--u) * 26); }
 
-  .info + main + .cta { padding-top: calc(var(--u) * 40); }
-  .cta { gap: calc(var(--u) * 24); padding: calc(var(--u) * 40) 0; }
+  .info + main + .cta { padding-top: calc(var(--u) * 31); }
+  .cta { gap: calc(var(--u) * 24); padding: calc(var(--u) * 31) 0; }
   .cta h2 { font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 28); }
   .cta__buttons { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: calc(var(--u) * 11); width: max-content; max-width: calc(100% - var(--u) * 50); }
   .cta__buttons .btn { flex: none; display: flex; }
@@ -126,7 +126,7 @@ html { scroll-behavior: auto; }
   .btn { --h: 38; --fs: 15; --p: 38; }
   .cta .btn { --h: 46; --fs: 18; --p: 42; }
   .cta__next { padding-top: calc(var(--u) * 13); font-size: calc(var(--u) * 18); line-height: calc(var(--u) * 26); text-align: center; white-space: nowrap; }
-  .cta--next-only { padding: calc(var(--u) * 40) 0; }
+  .cta--next-only { padding: calc(var(--u) * 31) 0; }
 }
 
 /* "Ytong / Catalog": שתי שורות בדסקטופ, שורה אחת במובייל (Figma) */
