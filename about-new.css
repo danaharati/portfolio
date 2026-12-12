@@ -18,7 +18,7 @@
 .what p { font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 32); margin-top: calc(var(--u) * -4); }
 
 @media (max-width: 800px) {
-  .hero--home .tagline { top: calc(var(--u) * 290); width: calc(var(--u) * 214); left: 50%; right: auto; transform: translateX(-50%); }
+  .hero--home .tagline { top: calc(var(--u) * 290 + var(--off)); width: calc(var(--u) * 214); left: 50%; right: auto; transform: translateX(-50%); }
   .aboutnew { height: auto; display: flex; flex-direction: column; padding: calc(var(--u) * 32) calc(var(--u) * 24) calc(var(--u) * 64); gap: calc(var(--u) * 16); }
   .an-title, .an-text, .what { position: static; width: auto; }
   .an-title { font-size: calc(var(--u) * 30); line-height: calc(var(--u) * 38); }
