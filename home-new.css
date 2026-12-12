@@ -67,9 +67,9 @@
   .dots { background-size: calc(var(--u) * 22) calc(var(--u) * 22); background-position: calc(var(--u) * 11) calc(var(--u) * 11); }
   .sheet { margin-top: 0; padding-top: calc(var(--u) * 28); clip-path: inset(0 var(--inset, calc(var(--u) * 24))); }
   .footer--home { height: max(calc(var(--u) * 460), 100svh); margin-top: 0; }
-  .footer--home .marquee { top: calc(var(--u) * 250); }
+  .footer--home .marquee { top: auto; bottom: calc(var(--u) * 114); }
   .footer--home .marquee__track span { font-size: calc(var(--u) * 80); line-height: calc(var(--u) * 96); padding-right: calc(var(--u) * 40); }
-  .flinks { top: calc(var(--u) * 90); font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 28); gap: calc(var(--u) * 12); }
+  .flinks { top: auto; bottom: calc(var(--u) * 262); font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 28); gap: calc(var(--u) * 12); }
   .flinks--a { left: calc(var(--u) * 32); } .flinks--b { left: calc(var(--u) * 200); }
   .footer--home .footer__copy { top: auto; bottom: calc(var(--u) * 30); }
   .trail { display: none; }

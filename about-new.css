@@ -18,13 +18,6 @@
 .what p { font-size: calc(var(--u) * 20); line-height: calc(var(--u) * 32); margin-top: calc(var(--u) * -4); }
 
 @media (max-width: 800px) {
-  .hero--sub { --off: max(0px, calc((100svh - var(--u) * 495) / 2)); height: max(calc(var(--u) * 495), 100svh); }
-  .hero--sub .hero__design { top: calc(var(--u) * 161 + var(--off)); width: calc(var(--u) * 368); font-size: calc(var(--u) * 80); }
-  .hero--sub .hero__beyond { top: calc(var(--u) * 220 + var(--off)); font-size: calc(var(--u) * 38); }
-  .hero--sub .scroll-down { top: calc(var(--u) * 423 + var(--off)); }
-  .hero--sub .float--pen { left: calc(var(--u) * 61.44); top: calc(var(--u) * 118.43 + var(--off)); width: calc(var(--u) * 20.04); height: calc(var(--u) * 100.07); }
-  .hero--sub .float--cursor { left: calc(var(--u) * 302); top: calc(var(--u) * 283 + var(--off)); width: calc(var(--u) * 66); height: calc(var(--u) * 72); }
-  .hero--home.hero--sub .tagline { width: calc(var(--u) * 214); font-size: calc(var(--u) * 15); line-height: calc(var(--u) * 20); top: calc(var(--u) * 290 + var(--off)); width: calc(var(--u) * 214); left: 50%; right: auto; transform: translateX(-50%); }
   .aboutnew { height: auto; display: flex; flex-direction: column; padding: calc(var(--u) * 32) calc(var(--u) * 24) calc(var(--u) * 64); gap: calc(var(--u) * 16); }
   .an-title, .an-text, .what { position: static; width: auto; }
   .an-title { font-size: calc(var(--u) * 30); line-height: calc(var(--u) * 38); }
