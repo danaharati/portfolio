@@ -382,17 +382,19 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
 
 .footer__links a:hover { text-decoration: underline; text-underline-offset: 0.15em; }
 
-/* project order: desktop reads Michsaf, Footvolley / Movo, Plantie / Ytong; phones read Michsaf, Footvolley, Plantie, Movo, Ytong (Figma home) */
+/* project order: desktop reads Michsaf, Footvolley / GRABO, Plantie / Ytong, Movo; phones read Michsaf, Footvolley, Plantie, Movo, GRABO, Ytong (Figma home) */
 @media (max-width: 800px) {
   .card--plantie { order: 1; }
   .card--movo { order: 2; }
-  .card--ytong { order: 3; }
+  .card--grabo { order: 3; }
+  .card--ytong { order: 4; }
 }
 
 /* Movo card: white card, the logo animation sits whole inside it */
 .card--movo .card__media { object-fit: contain; }
 .card--michsaf .card__media { object-fit: contain; }
 .card--footvolley .card__media { object-fit: contain; }
+.card--grabo .card__media { object-fit: contain; }
 
 /* back-to-top button (totop.js): bottom-right on every page */
 .to-top {
