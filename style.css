@@ -382,11 +382,11 @@ html.js .card.is-in:nth-child(even) { transition-delay: .12s; }
 
 .footer__links a:hover { text-decoration: underline; text-underline-offset: 0.15em; }
 
-/* project order: desktop reads Michsaf, Footvolley / GRABO, Plantie / Ytong, Movo; phones read Michsaf, Footvolley, Plantie, Movo, GRABO, Ytong (Figma home) */
+/* project order: desktop reads Michsaf, Footvolley / GRABO, Plantie / Ytong, Movo; phones read Michsaf, Footvolley, Plantie, GRABO, Movo, Ytong (Figma home) */
 @media (max-width: 800px) {
   .card--plantie { order: 1; }
-  .card--movo { order: 2; }
-  .card--grabo { order: 3; }
+  .card--grabo { order: 2; }
+  .card--movo { order: 3; }
   .card--ytong { order: 4; }
 }
 
